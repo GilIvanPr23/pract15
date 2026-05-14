@@ -1,0 +1,375 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\viewmodels\\managerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:viewmodels\\managerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\models\\electronicsstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:models\\electronicsstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\viewmodels\\visitorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:viewmodels\\visitorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\views\\visitorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:views\\visitorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\views\\managerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:views\\managerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\views\\visitorview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:views\\visitorview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\views\\managerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:views\\managerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|c:\\users\\user\\desktop\\itog\\gariev\\trpo\\pract15\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E93E89-BE26-6CA1-B9C6-0B33030C2CE6}|pract15.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:365008427:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Tag.cs",
+              "RelativeToolTip": "Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T00:13:14.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T00:11:11.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Brand.cs",
+              "RelativeToolTip": "Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T00:10:47.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:08:15.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ManagerView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\ManagerView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ManagerView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\ManagerView.xaml.cs",
+              "RelativeToolTip": "Views\\ManagerView.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:05:17.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ManagerView.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\ManagerView.xaml",
+              "RelativeDocumentMoniker": "Views\\ManagerView.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\ManagerView.xaml",
+              "RelativeToolTip": "Views\\ManagerView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T05:04:44.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VisitorView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\VisitorView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\VisitorView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\VisitorView.xaml.cs",
+              "RelativeToolTip": "Views\\VisitorView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:04:06.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VisitorView.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\VisitorView.xaml",
+              "RelativeDocumentMoniker": "Views\\VisitorView.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\VisitorView.xaml",
+              "RelativeToolTip": "Views\\VisitorView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T05:03:11.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:58:00.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T04:57:00.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T04:55:56.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManagerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\ManagerViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ManagerViewModel.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\ManagerViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ManagerViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIBAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:55:01.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VisitorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\VisitorViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VisitorViewModel.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\VisitorViewModel.cs",
+              "RelativeToolTip": "ViewModels\\VisitorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:54:12.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAFQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:53:25.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "Services\\DatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:50:33.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:49:51.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:48:53.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ElectronicsStoreContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\ElectronicsStoreContext.cs",
+              "RelativeDocumentMoniker": "Models\\ElectronicsStoreContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\Models\\ElectronicsStoreContext.cs",
+              "RelativeToolTip": "Models\\ElectronicsStoreContext.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv2kAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:42:49.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T04:35:13.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\itog\\gariev\\trpo\\pract15\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T04:35:11.189Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

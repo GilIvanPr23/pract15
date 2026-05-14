@@ -1,0 +1,50 @@
+﻿<Window x:Class="pract15.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:pract15.ViewModels"
+        xmlns:views="clr-namespace:pract15.Views"
+        Title="Магазин электроники" Height="750" Width="1200"
+        WindowStartupLocation="CenterScreen">
+
+    <Window.DataContext>
+        <vm:MainViewModel/>
+    </Window.DataContext>
+
+    <Window.Resources>
+        <DataTemplate DataType="{x:Type vm:VisitorViewModel}">
+            <views:VisitorView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:ManagerViewModel}">
+            <views:ManagerView/>
+        </DataTemplate>
+    </Window.Resources>
+
+    <Grid>
+        
+        <Border Background="#dfeaeb" Visibility="{Binding IsLoginVisible}">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="400">
+                <Border Background="White" Padding="40" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="МАГАЗИН ЭЛЕКТРОНИКИ" FontSize="24" FontWeight="Bold"
+                                   HorizontalAlignment="Center" Margin="0,0,0,15" Foreground="#00C4B4"/>
+                        <TextBlock Text="Пин-код менеджера:" Margin="0,0,0,5" FontWeight="SemiBold"/>
+                        <PasswordBox x:Name="PinBox" FontSize="18" Padding="10" Margin="0,0,0,15"/>
+                        <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" FontWeight="Bold"
+                                   Margin="0,5,0,15" HorizontalAlignment="Center"/>
+                        <Button Content="ВОЙТИ КАК МЕНЕДЖЕР"
+                                Click="ManagerLogin_Click"
+                                FontSize="14" Padding="15,12" Margin="0,0,0,10"
+                                Background="#00C4B4"/>
+                        <TextBlock Text="или" HorizontalAlignment="Center" Margin="0,10" Foreground="#999"/>
+                        <Button Content="ВОЙТИ КАК ПОСЕТИТЕЛЬ"
+                                Command="{Binding EnterAsVisitorCommand}"
+                                FontSize="14" Padding="15,12" Background="#00b4c4"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Border>
+
+       
+        <ContentControl Content="{Binding CurrentView}"/>
+    </Grid>
+</Window>
